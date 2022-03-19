@@ -1,4 +1,4 @@
 # Arcadia Microcontroller SOC Wiki
 
-## CPU Cores
-* 
+## RISC-V CPU Cores
+* [https://github.com/Arcadia-Microcomputer/SOC/wiki/MultiCycle-V1](MultiCycle V1)
