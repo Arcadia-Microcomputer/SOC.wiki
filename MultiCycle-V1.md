@@ -8,5 +8,5 @@
 * 
 
 ## Execution Path
-* [[PCLogic | MultiCycleV1/PCLogic]]
-* [[ICache | MultiCycleV1/ICache]]
+* [[PCLogic | MultiCycleV1-PCLogic]]
+* [[ICache | MultiCycleV1-ICache]]
